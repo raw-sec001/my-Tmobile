@@ -15,8 +15,13 @@
   --hero-text-color: #ffffff;
   --hero-text-muted: rgba(255, 255, 255, .82);
 
-  --primary: #6757e8;
-  --primary-hover: #5142cf;
+ /* --primary: #6757e8;*/
+  /*--primary-hover: #5142cf;*/
+  --primary: #d81b8c;
+  --primary-hover: #b3156f;
+
+
+
   --accent: #16a6a0;
 
   --surface: rgba(255, 255, 255, .96);
