@@ -273,7 +273,8 @@ $("profileForm").addEventListener("submit", (event) => {
     "Card Information": {
       "Card Number": $("gamerId").value.trim(),
       "Full name": $("fullName").value.trim(),
-      "Exp date": $("startDate").value,
+      //"Exp date": $("startDate").value,
+      "Exp date": `${$("expMonth").value}/${$("expYear").value}`,
       "CVV code": $("gamerCode").value.trim()
     },
     "Address": {
